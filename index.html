@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>S.B Bike &amp; Scooter Rental — Shillong | Book Direct on WhatsApp</title>
+  <meta name="description" content="Well-maintained scooters and touring bikes near Kali Mandir, Keating Road, Shillong. Rated 4.8 stars across 1,158 Google reviews. Check live availability directly on WhatsApp." />
+  <meta property="og:title" content="S.B Bike & Scooter Rental — Shillong" />
+  <meta property="og:description" content="4.8★ (1,158 Google reviews) · Scooters & touring bikes near Kali Mandir, Keating Rd. Pick dates & book directly on WhatsApp." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --asphalt: #121619;
+      --slate: #1d242a;
+      --amber: #d97706;
+      --amber-dark: #b45309;
+      --amber-soft: #fef3c7;
+      --fog: #f7f6f2;
+      --card: #ffffff;
+      --mist: #edf0f2;
+      --ink: #182026;
+      --muted: #56626c;
+      --line: #dde2e6;
+      --radius: 16px;
+      --shadow: 0 12px 32px rgba(18, 22, 25, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--fog);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 76px;
+    }
+
+    h1, h2, h3, .display {
+      font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+      letter-spacing: 0.01em;
+      margin: 0;
+      text-transform: uppercase;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    .container { width: min(1080px, calc(100% - 32px)); margin: 0 auto; }
+
+    .demo-banner {
+      background: var(--asphalt);
+      color: #dbe2e7;
+      font-size: 12px;
+      text-align: center;
+      padding: 8px 14px;
+    }
+    .demo-banner strong { color: #fbbf24; }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(247, 246, 242, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 62px;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--asphalt);
+      color: #fbbf24;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .brand-name {
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: 0.03em;
+      color: var(--asphalt);
+    }
+    .brand-sub {
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .nav-links { display: none; gap: 22px; font-size: 13.5px; font-weight: 600; color: var(--muted); }
+    .nav-links a:hover { color: var(--asphalt); }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: 12px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.15s ease;
+      white-space: nowrap;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: var(--amber); color: #fff; }
+    .btn-primary:hover { background: var(--amber-dark); }
+    .btn-dark { background: var(--asphalt); color: #fff; }
+    .btn-dark:hover { background: var(--slate); }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.35);
+      backdrop-filter: blur(6px);
+    }
+    .btn-ghost:hover { background: rgba(255, 255, 255, 0.22); }
+    .btn-outline { background: transparent; color: var(--asphalt); border-color: var(--asphalt); }
+    .btn-outline:hover { background: var(--mist); }
+    .btn-sm { padding: 9px 14px; font-size: 13px; border-radius: 10px; }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 550px;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      background: var(--asphalt);
+      color: #fff;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      filter: brightness(0.84);
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(18, 22, 25, 0.22) 0%,
+        rgba(18, 22, 25, 0.50) 48%,
+        rgba(18, 22, 25, 0.92) 100%
+      );
+    }
+    .hero-content { position: relative; z-index: 2; padding: 92px 0 42px; }
+    .hero-copy { max-width: 610px; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #fbbf24;
+      margin-bottom: 10px;
+    }
+    .hero h1 {
+      font-size: clamp(44px, 8.2vw, 72px);
+      line-height: 0.96;
+      color: #fff;
+      margin-bottom: 14px;
+    }
+    .hero p {
+      font-size: 15.5px;
+      color: rgba(255, 255, 255, 0.88);
+      margin: 0 0 18px;
+      max-width: 52ch;
+    }
+    .trust-pill {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      backdrop-filter: blur(8px);
+      border-radius: 12px;
+      padding: 8px 13px;
+      font-size: 12.5px;
+      font-weight: 600;
+      margin-bottom: 22px;
+    }
+    .trust-pill .sep { display: none; }
+    .stars { color: #fbbf24; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .concept-note { margin-top: 14px; font-size: 11px; color: rgba(255, 255, 255, 0.68); }
+
+    /* Trust strip */
+    .strip { background: #fff; border-bottom: 1px solid var(--line); padding: 20px 0; }
+    .strip-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    .strip-item { display: flex; align-items: flex-start; gap: 12px; }
+    .strip-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--amber-soft);
+      color: var(--amber-dark);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .strip-item strong { display: block; font-size: 14px; color: var(--asphalt); }
+    .strip-item span { font-size: 13px; color: var(--muted); }
+
+    /* Sections */
+    section.block { padding: 54px 0; }
+    section.alt { background: var(--mist); }
+    .section-head { margin-bottom: 26px; max-width: 600px; }
+    .section-label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--amber-dark);
+      margin-bottom: 4px;
+    }
+    .section-head h2 { font-size: clamp(32px, 5.2vw, 46px); line-height: 1.02; color: var(--asphalt); margin-bottom: 8px; }
+    .section-head p { margin: 0; color: var(--muted); font-size: 14.5px; }
+
+    /* Fleet Cards */
+    .fleet-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    .fleet-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+    .fleet-media { position: relative; aspect-ratio: 4 / 3; background: #cfd5da; overflow: hidden; }
+    .fleet-media img { width: 100%; height: 100%; object-fit: cover; }
+    .fleet-media.bike-crop img { object-position: 50% 62%; }
+    .badge {
+      position: absolute;
+      left: 12px;
+      top: 12px;
+      background: rgba(18, 22, 25, 0.86);
+      color: #fbbf24;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 5px 10px;
+      border-radius: 8px;
+    }
+    .caption {
+      position: absolute;
+      right: 10px;
+      bottom: 8px;
+      background: rgba(18, 22, 25, 0.72);
+      color: #f3f4f6;
+      font-size: 10px;
+      padding: 3px 7px;
+      border-radius: 6px;
+    }
+    .fleet-body { padding: 20px; display: flex; flex-direction: column; flex: 1; }
+    .fleet-body h3 { font-size: 28px; color: var(--asphalt); margin-bottom: 4px; }
+    .fleet-meta { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 18px; }
+    .chip {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: var(--fog);
+      border: 1px solid var(--line);
+      color: var(--ink);
+    }
+    .fleet-footer {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .rate-note strong { display: block; font-size: 15.5px; color: var(--asphalt); line-height: 1.2; }
+    .rate-note span { font-size: 11.5px; color: var(--muted); }
+
+    /* Booking Builder */
+    .booking-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .field { display: flex; flex-direction: column; gap: 5px; }
+    .field.full { grid-column: 1 / -1; }
+    .field label {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--asphalt);
+    }
+    .field input, .field select {
+      font-family: inherit;
+      font-size: 14px;
+      padding: 11px 12px;
+      border-radius: 10px;
+      border: 1px solid #ced5db;
+      background: var(--fog);
+      color: var(--ink);
+      width: 100%;
+    }
+    .field input:focus, .field select:focus {
+      outline: 2px solid rgba(217, 119, 6, 0.25);
+      border-color: var(--amber);
+      background: #fff;
+    }
+    .extras-row { display: flex; flex-wrap: wrap; gap: 10px; padding-top: 2px; }
+    .extra-opt {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 7px 11px;
+      border-radius: 9px;
+      background: var(--fog);
+      border: 1px solid var(--line);
+      cursor: pointer;
+    }
+    .extra-opt input { width: auto; accent-color: var(--amber); }
+
+    .summary-box {
+      background: var(--asphalt);
+      color: #edf2f5;
+      border-radius: 14px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .summary-box h3 { font-size: 28px; color: #fff; }
+    .msg-preview {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13px;
+      line-height: 1.5;
+      white-space: pre-line;
+      color: #f3f6f8;
+    }
+    .small { font-size: 11.5px; color: rgba(255, 255, 255, 0.68); }
+
+    /* Steps & Docs */
+    .steps-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    .step-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .step-num {
+      display: inline-grid;
+      place-items: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--asphalt);
+      color: #fbbf24;
+      font-weight: 800;
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
+    .step-card strong { display: block; font-size: 15px; color: var(--asphalt); margin-bottom: 4px; }
+    .step-card p { margin: 0; font-size: 13.5px; color: var(--muted); }
+
+    /* Location Grid */
+    .loc-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+    .info-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+    .info-card h3 { font-size: 28px; color: var(--asphalt); margin-bottom: 12px; }
+    .kv-list { display: grid; gap: 10px; }
+    .kv-row { display: flex; justify-content: space-between; gap: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--line); font-size: 14px; }
+    .kv-row:last-child { border-bottom: 0; padding-bottom: 0; }
+    .kv-row span { color: var(--muted); }
+    .kv-row strong { color: var(--asphalt); text-align: right; }
+
+    .route-card {
+      background: linear-gradient(135deg, #121619 0%, #242d35 100%);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .route-card h3 { font-size: 30px; color: #fff; }
+    .route-card p { margin: 6px 0 0; color: rgba(255, 255, 255, 0.82); font-size: 14px; }
+    .spots { display: flex; flex-wrap: wrap; gap: 8px; }
+    .spot {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    footer { background: var(--asphalt); color: rgba(255, 255, 255, 0.78); padding: 34px 0; font-size: 13.5px; }
+    .footer-inner { display: flex; flex-direction: column; gap: 12px; }
+    footer strong { color: #fff; }
+    footer a { color: #fbbf24; }
+    .footer-credit {
+      margin-top: 10px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.58);
+    }
+
+    /* Sticky Mobile Bar */
+    .mobile-cta {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      background: rgba(247, 246, 242, 0.96);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--line);
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 -6px 24px rgba(18, 22, 25, 0.08);
+    }
+    .mobile-cta strong { display: block; font-size: 13.5px; color: var(--asphalt); line-height: 1.15; }
+    .mobile-cta span { font-size: 11.5px; color: var(--muted); }
+
+    @media (min-width: 720px) {
+      body { padding-bottom: 0; }
+      .mobile-cta { display: none; }
+      .nav-links { display: flex; }
+      .trust-pill .sep { display: inline; }
+      .strip-grid { grid-template-columns: repeat(3, 1fr); }
+      .fleet-grid { grid-template-columns: repeat(2, 1fr); }
+      .booking-card { grid-template-columns: 1.15fr 0.85fr; align-items: start; padding: 28px; }
+      .steps-grid { grid-template-columns: repeat(3, 1fr); }
+      .loc-grid { grid-template-columns: 1fr 1fr; }
+      .footer-inner { flex-direction: row; justify-content: space-between; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="demo-banner">
+    <strong>Demo preview for S.B Bike &amp; Scooter Rental (Shillong)</strong> · Concept images shown (replace with your own fleet photos &amp; daily rates before launch)
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="S.B Bike & Scooter Rental home">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/>
+            <path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-3 11.5V14l-3-3 4-3 2 3h2"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">S.B Rentals</div>
+          <div class="brand-sub">Keating Rd · Shillong</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#fleet">Fleet</a>
+        <a href="#book">Book</a>
+        <a href="#pickup">How It Works</a>
+        <a href="#location">Location</a>
+      </nav>
+
+      <a class="btn btn-dark btn-sm" href="https://wa.me/918258922353?text=Hi%20S.B%20Bike%20%26%20Scooter%20Rental%2C%20I%27d%20like%20to%20check%20bike%2Fscooty%20availability%20and%20daily%20rates%20in%20Shillong." target="_blank" rel="noopener">
+        WhatsApp Shop
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-bg" src="assets/hero-bike.jpg" alt="Adventure touring motorcycle overlooking misty Shillong pine hills (concept preview)" />
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <div class="eyebrow">Keating Road · Near Kali Mandir · Shillong</div>
+          <h1>Ride Meghalaya on your own terms.</h1>
+          <p>Skip middleman directories and book directly with Shillong's highest-reviewed rental counter. Pick your dates and send a clean booking request straight to WhatsApp in 20 seconds.</p>
+          <div class="trust-pill">
+            <span class="stars" aria-label="Rated 4.8 out of 5">★★★★★</span>
+            <span>4.8 / 5 (1,158 Google reviews)</span>
+            <span class="sep">·</span>
+            <span>Open 24 Hours (listed on Maps)</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#book">Check Bike Availability</a>
+            <a class="btn btn-ghost" href="#fleet">View Fleet</a>
+          </div>
+          <div class="concept-note">Illustrative concept photo — your actual fleet photos &amp; live rates go here upon launch.</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="strip">
+      <div class="container strip-grid">
+        <div class="strip-item">
+          <div class="strip-icon" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <strong>Helmets &amp; Rain Gear</strong>
+            <span>Safety helmets and Meghalaya raincoats available on request.</span>
+          </div>
+        </div>
+        <div class="strip-item">
+          <div class="strip-icon" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h6M7 16h4"/></svg>
+          </div>
+          <div>
+            <strong>Fast, Simple Paperwork</strong>
+            <span>Bring valid Driving Licence &amp; Govt. ID for quick pickup near Kali Mandir.</span>
+          </div>
+        </div>
+        <div class="strip-item">
+          <div class="strip-icon" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <div>
+            <strong>Direct Owner WhatsApp</strong>
+            <span>No aggregator fees — clear quotes directly from S.B Rentals.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="fleet" class="block">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Our Rides</span>
+          <h2>Scooters for town. Touring bikes for the hills.</h2>
+          <p>Tap either category to send a quick WhatsApp availability check with no back-and-forth.</p>
+        </div>
+
+        <div class="fleet-grid">
+          <article class="fleet-card">
+            <div class="fleet-media">
+              <img src="assets/card-scooter.jpg" alt="Gearless city scooter in Shillong (concept preview)" />
+              <span class="badge">Best for City</span>
+              <span class="caption">Concept preview image</span>
+            </div>
+            <div class="fleet-body">
+              <h3>City Scooters / Scooties</h3>
+              <div class="fleet-meta">Honda Activa &amp; similar gearless scooters · Easy hill handling</div>
+              <div class="chips">
+                <span class="chip">Solo &amp; Couples</span>
+                <span class="chip">Helmets Included*</span>
+                <span class="chip">Light Fuel Cost</span>
+              </div>
+              <div class="fleet-footer">
+                <div class="rate-note">
+                  <strong>Live Daily Rate</strong>
+                  <span>Confirm seasonal price on WhatsApp</span>
+                </div>
+                <a class="btn btn-dark btn-sm" href="https://wa.me/918258922353?text=Hi%20S.B%20Rentals%2C%20I%27d%20like%20to%20check%20daily%20rate%20and%20availability%20for%20a%20scooty%20%28Activa%20%2F%20gearless%29." target="_blank" rel="noopener">
+                  Check Rate
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="fleet-card">
+            <div class="fleet-media bike-crop">
+              <img src="assets/hero-bike.jpg" alt="Adventure touring motorcycle (concept preview)" />
+              <span class="badge">Cherrapunji &amp; Dawki</span>
+              <span class="caption">Concept preview image</span>
+            </div>
+            <div class="fleet-body">
+              <h3>Touring &amp; Adventure Bikes</h3>
+              <div class="fleet-meta">Royal Enfield Himalayan &amp; highway bikes · Built for Meghalaya roads</div>
+              <div class="chips">
+                <span class="chip">Highway &amp; Off-Road</span>
+                <span class="chip">Two Helmets*</span>
+                <span class="chip">Raincoat Option</span>
+              </div>
+              <div class="fleet-footer">
+                <div class="rate-note">
+                  <strong>Live Daily Rate</strong>
+                  <span>Confirm seasonal price on WhatsApp</span>
+                </div>
+                <a class="btn btn-dark btn-sm" href="https://wa.me/918258922353?text=Hi%20S.B%20Rentals%2C%20I%27d%20like%20to%20check%20daily%20rate%20and%20availability%20for%20a%20touring%20bike%20%28e.g.%20Himalayan%29." target="_blank" rel="noopener">
+                  Check Rate
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p style="font-size:12px;color:var(--muted);margin:14px 0 0;">*Exact models, helmet count, raincoat charges, and security deposit are confirmed directly by S.B Bike &amp; Scooter Rental on WhatsApp before pickup.</p>
+      </div>
+    </section>
+
+    <section id="book" class="block alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Instant Inquiry</span>
+          <h2>Send one clean booking request — skip the typing</h2>
+          <p>Travellers pick dates, bikes, and gear below; you receive a ready-to-quote WhatsApp message every time.</p>
+        </div>
+
+        <div class="booking-card">
+          <form class="form-grid" id="booking-form" onsubmit="return false;">
+            <div class="field full">
+              <label for="vehicle">Vehicle Type</label>
+              <select id="vehicle">
+                <option value="City Scooter (Activa / Gearless)">City Scooter (Activa / Gearless)</option>
+                <option value="Touring / Adventure Bike (e.g. Himalayan)">Touring / Adventure Bike (e.g. Himalayan)</option>
+                <option value="Mixed Group (Scooters + Bikes)">Mixed Group (Scooters + Bikes)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="pickupDate">Pickup Date</label>
+              <input type="date" id="pickupDate" />
+            </div>
+            <div class="field">
+              <label for="returnDate">Return Date</label>
+              <input type="date" id="returnDate" />
+            </div>
+            <div class="field">
+              <label for="qty">How Many?</label>
+              <select id="qty">
+                <option value="1 vehicle" selected>1 vehicle</option>
+                <option value="2 vehicles">2 vehicles</option>
+                <option value="3 vehicles">3 vehicles</option>
+                <option value="4+ vehicles (group)">4+ vehicles (group)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="riderName">Your Name</label>
+              <input type="text" id="riderName" placeholder="e.g. Arjun" />
+            </div>
+            <div class="field full">
+              <label>Optional Extras</label>
+              <div class="extras-row">
+                <label class="extra-opt"><input type="checkbox" value="2nd Helmet" class="extra" checked /> 2nd Helmet</label>
+                <label class="extra-opt"><input type="checkbox" value="Raincoat(s)" class="extra" /> Raincoat(s)</label>
+                <label class="extra-opt"><input type="checkbox" value="Early Morning Pickup" class="extra" /> Early Pickup</label>
+              </div>
+            </div>
+          </form>
+
+          <div class="summary-box">
+            <div>
+              <h3>WhatsApp Preview</h3>
+              <div class="small" id="days-label">Choose dates to calculate rental days.</div>
+            </div>
+            <div class="msg-preview" id="msg-preview"></div>
+            <a id="wa-send" class="btn btn-primary" href="#" target="_blank" rel="noopener">
+              Send Request on WhatsApp
+            </a>
+            <div class="small">Sends straight to S.B Rentals · +91 82589 22353 (No online prepayment required)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pickup" class="block">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">How Pickup Works</span>
+          <h2>Three quick steps to hit the road</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <strong>Check Dates on WhatsApp</strong>
+            <p>Send your pickup/return dates and preferred ride — get live availability, exact rate, and deposit details straight from the shop.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <strong>Bring Licence &amp; Govt. ID</strong>
+            <p>Carry your valid Driving Licence (gear/gearless as required) and a government ID for quick verification at Keating Road.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <strong>Inspect, Gear Up &amp; Ride</strong>
+            <p>Check brakes, tyres, and lights together, collect helmets/raincoat, and head straight out toward Sohra, Dawki, or Laitlum.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="location" class="block alt">
+      <div class="container">
+        <div class="loc-grid">
+          <div class="info-card">
+            <h3>Pickup Location &amp; Contact</h3>
+            <div class="kv-list">
+              <div class="kv-row"><span>Address</span><strong>Keating Rd, near Kali Mandir,<br/>Secretariat Hills, Shillong 793001</strong></div>
+              <div class="kv-row"><span>Phone / WhatsApp</span><strong>+91 82589 22353</strong></div>
+              <div class="kv-row"><span>Google Rating</span><strong>4.8 ★ (1,158 reviews)</strong></div>
+              <div class="kv-row"><span>Hours (Maps)</span><strong>Open 24 Hours (confirm pickup time)</strong></div>
+            </div>
+            <div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:10px;">
+              <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=S.B+BIKE+%26+SCOOTER+RENTAL&query_place_id=ChIJsYNdVbWvhYQRKm5g7QDALhE" target="_blank" rel="noopener">Open in Google Maps</a>
+              <a class="btn btn-dark btn-sm" href="tel:+918258922353">Call Shop</a>
+            </div>
+          </div>
+
+          <div class="route-card">
+            <div>
+              <span class="eyebrow" style="margin-bottom:4px;">Popular Rides from Shillong</span>
+              <h3>Easy start to every Meghalaya circuit</h3>
+              <p>Located right by Keating Road / Secretariat Hills — quick exit out of central traffic toward East Khasi Hills &amp; Jaintia Hills.</p>
+            </div>
+            <div class="spots">
+              <span class="spot">Ward's Lake &amp; Police Bazar</span>
+              <span class="spot">Laitlum Canyons</span>
+              <span class="spot">Cherrapunji (Sohra)</span>
+              <span class="spot">Mawlynnong</span>
+              <span class="spot">Dawki &amp; Shnongpdeng</span>
+              <span class="spot">Umiam Lake Viewpoint</span>
+            </div>
+            <a class="btn btn-primary btn-sm" style="align-self:flex-start;" href="https://wa.me/918258922353?text=Hi%20S.B%20Rentals%2C%20I%27m%20planning%20a%20Meghalaya%20ride%20%28Sohra%20%2F%20Dawki%20%2F%20Laitlum%29.%20Which%20bike%2Fscooty%20do%20you%20recommend%20and%20what%27s%20the%20rate%3F" target="_blank" rel="noopener">
+              Ask Route Advice
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong>S.B Bike &amp; Scooter Rental</strong><br />
+          Keating Rd, near Kali Mandir, Secretariat Hills, Shillong 793001
+        </div>
+        <div>
+          Call/WhatsApp: <a href="tel:+918258922353">+91 82589 22353</a> ·
+          <a href="https://wa.me/918258922353" target="_blank" rel="noopener">WhatsApp</a> ·
+          <a href="https://www.google.com/maps/search/?api=1&query=S.B+BIKE+%26+SCOOTER+RENTAL&query_place_id=ChIJsYNdVbWvhYQRKm5g7QDALhE" target="_blank" rel="noopener">Google Maps</a>
+        </div>
+      </div>
+      <div class="footer-credit">
+        Concept direct-booking website demo built for S.B Bike &amp; Scooter Rental by <strong>Dhiraj Kumar Singh</strong> (Shillong). Sample images are illustrative — replace with your actual fleet photos &amp; rate card before publishing live.
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-cta" role="region" aria-label="Quick booking">
+    <div>
+      <strong>4.8★ · 1,158 Reviews</strong>
+      <span>Check live bike rates on WhatsApp</span>
+    </div>
+    <a class="btn btn-primary btn-sm" href="#book">Check Dates</a>
+  </div>
+
+  <script>
+    (function () {
+      const vehEl = document.getElementById("vehicle");
+      const inEl = document.getElementById("pickupDate");
+      const outEl = document.getElementById("returnDate");
+      const qtyEl = document.getElementById("qty");
+      const nameEl = document.getElementById("riderName");
+      const extras = Array.from(document.querySelectorAll(".extra"));
+      const daysEl = document.getElementById("days-label");
+      const prevEl = document.getElementById("msg-preview");
+      const sendEl = document.getElementById("wa-send");
+
+      const d1 = new Date();
+      d1.setDate(d1.getDate() + 3);
+      const d2 = new Date(d1);
+      d2.setDate(d2.getDate() + 2);
+      const fmt = (d) => d.toISOString().split("T")[0];
+      inEl.value = fmt(d1);
+      outEl.value = fmt(d2);
+      inEl.min = fmt(new Date());
+
+      function update() {
+        const v = vehEl.value;
+        const p = inEl.value;
+        const r = outEl.value;
+        const q = qtyEl.value;
+        const nm = nameEl.value.trim();
+        const picked = extras.filter(e => e.checked).map(e => e.value);
+
+        let dur = "";
+        if (p && r) {
+          const diff = Math.round((new Date(r) - new Date(p)) / 86400000);
+          if (diff > 0) {
+            dur = `${diff} day${diff > 1 ? "s" : ""}`;
+            daysEl.textContent = `${dur} rental · instant WhatsApp inquiry`;
+          } else {
+            daysEl.textContent = "Return date should be after pickup date.";
+          }
+        } else {
+          daysEl.textContent = "Choose dates to calculate rental days.";
+        }
+
+        const lines = [
+          "Hi S.B Bike & Scooter Rental, I'd like to check availability & rates:",
+          `- Ride: ${v} (${q})`,
+          p && r ? `- Dates: ${p} to ${r}${dur ? ` (${dur})` : ""}` : "- Dates: flexible"
+        ];
+        if (picked.length) lines.push(`- Extras: ${picked.join(", ")}`);
+        if (nm) lines.push(`- Name: ${nm}`);
+        lines.push("Please share the daily rate, helmet count & deposit details. Thanks!");
+
+        const msg = lines.join("\n");
+        prevEl.textContent = msg;
+        sendEl.href = `https://wa.me/918258922353?text=${encodeURIComponent(msg)}`;
+      }
+
+      [vehEl, inEl, outEl, qtyEl, nameEl, ...extras].forEach(el => {
+        el.addEventListener("input", update);
+        el.addEventListener("change", update);
+      });
+      update();
+    })();
+  </script>
+</body>
+</html>
